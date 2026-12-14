@@ -314,7 +314,7 @@ Phases overlap. Annotation (P4) is the **critical path** and should start as soo
 |---|---|
 | D1 | **Northern Ndebele (Zimbabwe, `nde`)** is the target variety. Reason: no VQA dataset exists for **either** Ndebele variety (✅✅ checked in Afri-MCQA, CVQA and IrokoBench), so data availability doesn't separate them. Northern Ndebele gives the stronger research contribution (zero-resource; isiZulu→Ndebele transfer, C2) and matches the student's Zimbabwean annotator network. **Fallback:** if Northern Ndebele annotators can't be recruited by the end of Phase 4 planning, switch to Southern Ndebele (`nbl`) and re-scope C2. Every data item is tagged with an ISO 639-3 code (`eng`, `zul`, `nde`). |
 | D2 | Refined contribution **C1–C4 approved**. |
-| D3 | Annotator requirements specified to the student (see the Phase 2 annotation plan). Numbers pending. |
+| D3 | Student will try to recruit **3 annotators** (not yet confirmed; whether this means 3 in total or 3 per language, and the language split, still to be confirmed). The annotation design in Phase 2 must be valid for this number. |
 | D4 | Compute: **Google Colab** first (development, zero-shot pilot, small LoRA runs), then a **rented GPU server** for the full experiments once the pipeline works. Code must therefore run in a notebook **and** as plain scripts with identical configs. |
 | D5 | No hard deadline. Quality over speed. Ethics procedure to be confirmed with the institution. |
 | D6 | GitHub repository: `KelvinM9187/afrovision`. |
