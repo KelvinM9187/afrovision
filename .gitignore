@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+# never commit model weights or private data
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+checkpoints/
+outputs/
+data/private/
+data/images/
+wandb/
+.ipynb_checkpoints/
